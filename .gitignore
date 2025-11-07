@@ -1,0 +1,106 @@
+## ===========================
+## Visual Studio / .NET / WPF
+## ===========================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+Debug/
+Release/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]uild/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.config
+*.manifest
+*.tmp
+*.dbmdl
+*.bak
+*.log
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.vspscc
+*.vssscc
+.vs/
+.vscode/
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+*.db
+ipch/
+
+# NuGet
+*.nupkg
+*.snupkg
+# NuGet packages folder
+packages/
+# Exclude if you use package restore
+!**/packages/build/
+# Optional: Uncomment to keep build folder under packages
+#!**/packages/repositories.config
+
+# Windows / System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Publish outputs
+publish/
+app.publish/
+*.publishsettings
+
+# Temporary files
+*.tmp
+*.temp
+*.pidb
+*.svclog
+*.scc
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Rider / JetBrains
+.idea/
+*.DotSettings.user
+
+# Local test results
+TestResult*/
+*.VisualState.xml
+*.coverage
+*.coveragexml
+
+# Other generated files
+*.wrn
+*.err
+*.sbr
+*.tlh
+*.tli
+_ReSharper*/
+*.[Rr]e[Ss]harper*/
+*.resharper
+[Tt]est[Rr]esult*
+
+# MSBuild binary and log
+*.binlog
+
+# Other
+*.swp
+*.DS_Store
